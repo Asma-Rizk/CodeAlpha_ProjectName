@@ -1,0 +1,14 @@
+C:\Users\10\OneDrive\Desktop\codeAlpha\CodeAlpha\bin\Debug\net8.0\CodeAlpha.exe
+C:\Users\10\OneDrive\Desktop\codeAlpha\CodeAlpha\bin\Debug\net8.0\CodeAlpha.deps.json
+C:\Users\10\OneDrive\Desktop\codeAlpha\CodeAlpha\bin\Debug\net8.0\CodeAlpha.runtimeconfig.json
+C:\Users\10\OneDrive\Desktop\codeAlpha\CodeAlpha\bin\Debug\net8.0\CodeAlpha.dll
+C:\Users\10\OneDrive\Desktop\codeAlpha\CodeAlpha\bin\Debug\net8.0\CodeAlpha.pdb
+C:\Users\10\OneDrive\Desktop\codeAlpha\CodeAlpha\obj\Debug\net8.0\CodeAlpha.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\10\OneDrive\Desktop\codeAlpha\CodeAlpha\obj\Debug\net8.0\CodeAlpha.AssemblyInfoInputs.cache
+C:\Users\10\OneDrive\Desktop\codeAlpha\CodeAlpha\obj\Debug\net8.0\CodeAlpha.AssemblyInfo.cs
+C:\Users\10\OneDrive\Desktop\codeAlpha\CodeAlpha\obj\Debug\net8.0\CodeAlpha.csproj.CoreCompileInputs.cache
+C:\Users\10\OneDrive\Desktop\codeAlpha\CodeAlpha\obj\Debug\net8.0\CodeAlpha.dll
+C:\Users\10\OneDrive\Desktop\codeAlpha\CodeAlpha\obj\Debug\net8.0\refint\CodeAlpha.dll
+C:\Users\10\OneDrive\Desktop\codeAlpha\CodeAlpha\obj\Debug\net8.0\CodeAlpha.pdb
+C:\Users\10\OneDrive\Desktop\codeAlpha\CodeAlpha\obj\Debug\net8.0\CodeAlpha.genruntimeconfig.cache
+C:\Users\10\OneDrive\Desktop\codeAlpha\CodeAlpha\obj\Debug\net8.0\ref\CodeAlpha.dll
